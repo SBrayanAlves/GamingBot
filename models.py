@@ -9,4 +9,4 @@ class GameDeal(Base):
     __tablename__ = 'game_deals'
     
     id = Column(Integer, primary_key=True, autoincrement=True)
-    deal_ID = Column(String, unique=True, nullable=False)
+    deal_ID = Column(String, unique=True, nullable=False, index=True)
